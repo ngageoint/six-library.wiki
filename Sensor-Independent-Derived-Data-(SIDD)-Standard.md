@@ -30,4 +30,4 @@ _The SIDD standard is broken into three documents_
 * SIDD Product Image Pixel Data 
 
 
-In addition to the above documents, a SIX C++ library reference has been implemented and is hosted in the subversion repository on this site. 
+In addition to the above documents, a SIX C++ library reference has been implemented and is hosted in the git repository on this site. 
