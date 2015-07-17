@@ -15,7 +15,7 @@ _The SIDD standard is broken into three documents_
 
 
 
-• [**SIDD NITF File Format Document **](https://github.com/ngageoint/six-library/blob/master/docs/SIDD_NITF_File_Format_DD_v1.0.0.pdf)- specifies the placement of SIDD products into the NITF 2.1 container. The NITF 2.1 file container format is described in MIL-STD-2500C, National Imagery Transmission Format, Version 2.1, dated 01 May 2006. The following topics are covered. 
+• [**SIDD NITF File Format Document**](https://github.com/ngageoint/six-library/blob/master/docs/SIDD_NITF_File_Format_DD_v1.0.0.pdf)- specifies the placement of SIDD products into the NITF 2.1 container. The NITF 2.1 file container format is described in MIL-STD-2500C, National Imagery Transmission Format, Version 2.1, dated 01 May 2006. The following topics are covered. 
 * Capabilities & Limitations 
 * File Container Organization 
 * File Container Metadata 
