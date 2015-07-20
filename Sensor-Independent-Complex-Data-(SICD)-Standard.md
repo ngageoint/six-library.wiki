@@ -2,8 +2,8 @@
 
 ###### A SAR complex image is an intermediate data product. The real utility is in the products and measurements that may be derived from it. The quality of the pixel array (resolution, SNR, etc.), along with the set of metadata provided, are critical in generating the derived products. The “sensor independence” of the SICD product refers to the ability of the allowed pixel array and metadata options to accurately describe the image products from many sensors and data processing systems. Sensor independence does NOT mean that all products have the same format for the pixel array or the same set of metadata parameters. 
 
-[SICD Design and Implementation Description Document](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/NGA.STND.0024-1_1%200.pdf)
+[**SICD Design and Implementation Description Document**](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/NGA.STND.0024-1_1%200.pdf)
 
-[SICD File Format Description Document](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/SICD_Volume_2.pdf)
+[**SICD File Format Description Document**](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/SICD_Volume_2.pdf)
 
-[SICD Image Projections Description Document](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/NGA%20STND%200024-3_1%200.pdf)
+[**SICD Image Projections Description Document**](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/NGA%20STND%200024-3_1%200.pdf)
