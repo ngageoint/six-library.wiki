@@ -1,5 +1,3 @@
-![alt tag](https://github.com/ngageoint/six-library/tree/master/docs/six_logo.png?raw=true)
-
 Many equations from the SICD and SIDD documentation are included in SIX (note that in the descriptions below, following document convention, scene and ground are used interchangeably, as are image and slant): 
 
 | Description                                                                                        | Document Reference                | SIX Implementation                                                        | Additional Notes                                                         |
