@@ -1,0 +1,3 @@
+The Community Sensor Model ([CSM](https://github.com/sminster/csm)) plugin can be used to geolocate and mensurate SICD and SIDD data in a CSM-compliant application.
+
+The CSM SICD/SIDD plugin is compliant with CSM 3.0.1 and supports both PFA and Range-Zero SICD formulations. It is released open-source as part of the SIX library. New versions are integrated into MSP as they perform releases roughly every six months. Their October 2014 release will contain version 1.1 of the SICD/SIDD plugin (tagged  here) which support error propagation.
