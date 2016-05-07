@@ -1,4 +1,4 @@
-TSX Dataset from 1/28/2016
+TSX Sample Public Dataset from 1/28/2016 converted to SICD via Matlab SAR Toolbox:
 
 ```
 <SICD xmlns="urn:SICD:1.1.0">
