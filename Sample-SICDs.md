@@ -4,6 +4,8 @@ TSX Sample Public Dataset from 1/28/2008 converted to SICD via Matlab SAR Toolbo
 * [32-bit float SICD XML](https://six-library.s3.amazonaws.com/sicd_example_RMA_RGZERO_RE32F_IM32F-XML_DATA_CONTENT0.xml)
 * [32-bit float NITF](https://six-library.s3.amazonaws.com/sicd_example_RMA_RGZERO_RE32F_IM32F.nitf)
 
+---
+
 Same dataset, cropped and split into multiple image segments to demonstrate SICD formatting for these two aspects.  Cropped to 200 rows x 100 cols with start row of 123 and start col of 456, split into 8 image segments.  FYI, this was performed using the following SIX utilities:
 ```
 crop_sicd --start-row 123 --start-col 456 --num-rows 200 --num-cols 100 sicd_example_RMA_RGZERO_RE32F_IM32F.nitf cropped.nitf
