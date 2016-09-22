@@ -7,3 +7,5 @@
 [**SICD File Format Description Document**](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/SICD_Volume_2.pdf)
 
 [**SICD Image Projections Description Document**](http://www.gwg.nga.mil/ntb/baseline/docs/SICD/NGA%20STND%200024-3_1%200.pdf)
+
+[**Schemas](https://github.com/ngageoint/six-library/tree/master/six/modules/c%2B%2B/six.sicd/conf/schema)
