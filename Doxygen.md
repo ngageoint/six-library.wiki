@@ -1,1 +1,1 @@
-Doxygen for a recent SIX build is available at
+Doxygen (generated HTML class descriptions) is available at https://six-library.s3.amazonaws.com/html/index.html
