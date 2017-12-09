@@ -12,4 +12,5 @@ crop_sicd --start-row 123 --start-col 456 --num-rows 200 --num-cols 100 sicd_exa
 round_trip_six --size 21527 --schema install/conf/schema/six cropped.nitf sicd_example_RMA_RGZERO_RE32F_IM32F_cropped_multiple_image_segments.nitf
 ```
 * [32-bit float SICD XML](https://six-library.s3.amazonaws.com/sicd_example_RMA_RGZERO_RE32F_IM32F_cropped_multiple_image_segments-XML_DATA_CONTENT0.xml)
-* [32-bit float NITF](https://six-library.s3.amazonaws.com/sicd_example_RMA_RGZERO_RE32F_IM32F_cropped_multiple_image_segments.nitf)
+* [32-bit float NITF (SICD 1.1.0 format)](https://six-library.s3.amazonaws.com/sicd_example_RMA_RGZERO_RE32F_IM32F_cropped_multiple_image_segments.nitf)
+* [32-bit float NITF (SICD 1.2.0 format)](https://six-library.s3.amazonaws.com/sicd_example_RMA_RGZERO_RE32F_IM32F_cropped_multiple_image_segments_v1.2.nitf)
