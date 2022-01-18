@@ -1,12 +1,12 @@
 Interferometric set of SICDs, high resolution, quad-pol, squinted, formed through Polar Format Algorithm (PFA):
-* [Dataset #1 HH](https://six-library.s3.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_HH.nitf)
-* [Dataset #1 HV](https://six-library.s3.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_HV.nitf)
-* [Dataset #1 VH](https://six-library.s3.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_VH.nitf)
-* [Dataset #1 VV](https://six-library.s3.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_VV.nitf)
-* [Dataset #2 HH](https://six-library.s3.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_HH.nitf)
-* [Dataset #2 HV](https://six-library.s3.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_HV.nitf)
-* [Dataset #2 VH](https://six-library.s3.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_VH.nitf)
-* [Dataset #2 VV](https://six-library.s3.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_VV.nitf)
+* [Dataset #1 HH](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_HH.nitf)
+* [Dataset #1 HV](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_HV.nitf)
+* [Dataset #1 VH](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_VH.nitf)
+* [Dataset #1 VV](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_1_PFA_RE32F_IM32F_VV.nitf)
+* [Dataset #2 HH](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_HH.nitf)
+* [Dataset #2 HV](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_HV.nitf)
+* [Dataset #2 VH](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_VH.nitf)
+* [Dataset #2 VV](https://six-library-github-public.s3.us-east-2.amazonaws.com/sicd_example_2_PFA_RE32F_IM32F_VV.nitf)
 
 ---
 
