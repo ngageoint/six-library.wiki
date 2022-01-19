@@ -4,7 +4,7 @@
 
 _The SIDD standard is broken into three documents_
 
-• [**SIDD Design & Implementation Document**](https://github.com/ngageoint/six-library/blob/master/docs/SIDD_Design_Impl_DD_v1.0.0.pdf) - provides metadata specifications for common tasks which are designed to support basic exploitation, geographic measurements, exploitation, and proper visual display. Additionally, this document specifies the SIDD supported coordinate systems and product image pixel arrays. This document covers the following: 
+• [**SIDD Design & Implementation Document**](https://nsgreg.nga.mil/doc/view?i=5009) - provides metadata specifications for common tasks which are designed to support basic exploitation, geographic measurements, exploitation, and proper visual display. Additionally, this document specifies the SIDD supported coordinate systems and product image pixel arrays. This document covers the following: 
 * Image Pixel Array Definition 
 * Coordinate Systems 
 * Primitive Data Types 
@@ -15,14 +15,14 @@ _The SIDD standard is broken into three documents_
 
 
 
-• [**SIDD NITF File Format Document**](https://github.com/ngageoint/six-library/blob/master/docs/SIDD_NITF_File_Format_DD_v1.0.0.pdf)- specifies the placement of SIDD products into the NITF 2.1 container. The NITF 2.1 file container format is described in MIL-STD-2500C, National Imagery Transmission Format, Version 2.1, dated 01 May 2006. The following topics are covered. 
+• [**SIDD NITF File Format Document**](https://nsgreg.nga.mil/doc/view?i=5016)- specifies the placement of SIDD products into the NITF 2.1 container. The NITF 2.1 file container format is described in MIL-STD-2500C, National Imagery Transmission Format, Version 2.1, dated 01 May 2006. The following topics are covered. 
 * Capabilities & Limitations 
 * File Container Organization 
 * File Container Metadata 
 * SIDD Product Metadata 
 * SIDD Product Image Pixel Data 
 
-• [**SIDD GeoTIFF File Format Document** ](https://github.com/ngageoint/six-library/blob/master/docs/SIDD_GeoTIFF_File_Format_DD_v1.0.0.pdf)- specifies the placement of SIDD products into the GeoTIFF 1.0 format. The GeoTIFF 1.0 file container format is based on TIFF 6.0, currently controlled by Adobe. The following topics are covered. 
+• [**SIDD GeoTIFF File Format Document** ](https://nsgreg.nga.mil/doc/view?i=5017)- specifies the placement of SIDD products into the GeoTIFF 1.0 format. The GeoTIFF 1.0 file container format is based on TIFF 6.0, currently controlled by Adobe. The following topics are covered. 
 * Capabilities & Limitations 
 * File Container Organization 
 * File Container Metadata 
